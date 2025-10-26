@@ -1,0 +1,50 @@
+# Local Development Environment Variables
+# Copy this file to .dev.vars and update with your actual values
+# .dev.vars is gitignored and will be loaded by wrangler dev
+
+# Environment
+ENVIRONMENT=development
+API_VERSION=v1
+
+# File Upload Settings
+MAX_FILE_SIZE=10485760
+ALLOWED_PHOTO_TYPES=image/jpeg,image/png,image/webp
+
+# Rate Limiting
+RATE_LIMIT_PER_MINUTE=120
+
+# CORS Origins (comma-separated)
+CORS_ORIGINS=http://localhost:3000,http://localhost:5173,http://localhost:8080
+
+# JWT Secret (generate a secure random string for production)
+JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+
+# Session Settings
+SESSION_DURATION=86400
+
+# Database IDs (will be populated after wrangler d1 create)
+# D1_DATABASE_ID=your-d1-database-id
+
+# R2 Bucket Names (will be populated after wrangler r2 bucket create)
+# R2_BUCKET_NAME=baby-amalia-photos-dev
+
+# KV Namespace IDs (will be populated after wrangler kv:namespace create)
+# KV_SESSIONS_ID=your-kv-namespace-id
+
+# Feature Flags
+ENABLE_REGISTRATION=true
+ENABLE_PHOTO_UPLOAD=true
+ENABLE_OFFLINE_SYNC=true
+
+# Analytics (optional)
+# ANALYTICS_TOKEN=your-analytics-token
+
+# External Services (optional)
+# SMTP_HOST=smtp.example.com
+# SMTP_PORT=587
+# SMTP_USER=your-smtp-user
+# SMTP_PASS=your-smtp-password
+
+# Debug Settings
+DEBUG_MODE=true
+LOG_LEVEL=debug

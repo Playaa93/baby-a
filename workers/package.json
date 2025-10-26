@@ -1,0 +1,44 @@
+{
+  "name": "baby-amalia-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Workers API for Baby Amalia PWA",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:production": "wrangler deploy --env production",
+    "build": "echo Skipping TypeScript compilation for quick deployment",
+    "typecheck": "tsc --noEmit",
+    "d1:create": "wrangler d1 create baby-amalia-db",
+    "d1:migrate": "wrangler d1 migrations apply baby-amalia-db",
+    "d1:migrate:local": "wrangler d1 migrations apply baby-amalia-db --local",
+    "r2:create": "wrangler r2 bucket create baby-amalia-photos",
+    "kv:create": "wrangler kv:namespace create SESSIONS",
+    "tail": "wrangler tail",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "drizzle-orm": "^0.44.7",
+    "hono": "^4.0.0",
+    "jose": "^5.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "nanoid": "^5.0.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.1.0",
+    "@cloudflare/workers-types": "^4.20250106.0",
+    "@types/node": "^20.11.5",
+    "drizzle-kit": "^0.31.5",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0",
+    "wrangler": "^3.78.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

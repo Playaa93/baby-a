@@ -1,0 +1,62 @@
+{
+  "name": "Baby Amalia - Gestion de Bébé",
+  "short_name": "Baby Amalia",
+  "description": "Application PWA moderne pour suivre et gérer tous les aspects de votre bébé",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f472b6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/dashboard.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshots/tracking.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["health", "lifestyle", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Ajouter Biberon",
+      "short_name": "Biberon",
+      "description": "Enregistrer rapidement un biberon",
+      "url": "/tracking?type=bottle",
+      "icons": [{ "src": "/shortcuts/bottle.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Changer Couche",
+      "short_name": "Couche",
+      "description": "Enregistrer un changement de couche",
+      "url": "/tracking?type=diaper",
+      "icons": [{ "src": "/shortcuts/diaper.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Assistant IA",
+      "short_name": "IA",
+      "description": "Poser une question à l'assistant",
+      "url": "/ai-assistant",
+      "icons": [{ "src": "/shortcuts/ai.png", "sizes": "96x96" }]
+    }
+  ]
+}
